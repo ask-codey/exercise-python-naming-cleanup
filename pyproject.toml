@@ -1,0 +1,3 @@
+# Turns on Ruff's N rules: the PEP 8 naming checks. Ready to use.
+[tool.ruff.lint]
+extend-select = ["N"]
